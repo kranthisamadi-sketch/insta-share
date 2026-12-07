@@ -1,0 +1,121 @@
+.login-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto', sans-serif;
+  padding: 20px;
+}
+
+.login-website-desktop-img {
+  width: 573px;
+  height: 300px;
+  object-fit: contain;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0px 8px 40px 0px #07070714;
+}
+
+.login-website-logo-image {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+}
+
+.website-title {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  text-align: center;
+  color: #262626;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.input-label {
+  margin-bottom: 0;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 16px;
+  color: #475569;
+}
+
+.username-input-field,
+.password-input-field {
+  font-size: 14px;
+  height: 40px;
+  border: 1px solid #d7dfe9;
+  background-color: #e2e8f0;
+  color: #64748b;
+  border-radius: 2px;
+  margin-top: 5px;
+  padding: 8px 16px;
+  outline: none;
+  width: 100%;
+}
+
+.login-button {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  color: #ffffff;
+  height: 40px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 2px;
+  background-color: #0b69ff;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.error-message {
+  align-self: flex-start;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  margin-top: 3px;
+  margin-bottom: 0;
+  color: #ff0b37;
+}
+
+@media screen and (max-width: 767px) {
+  .login-container {
+    padding: 0;
+  }
+
+  .login-website-desktop-img {
+    display: none;
+  }
+
+  .form-container {
+    min-height: 70vh;
+    justify-content: center;
+    margin: auto;
+    padding: 20px;
+    box-shadow: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .login-container {
+    gap: 60px;
+  }
+}
